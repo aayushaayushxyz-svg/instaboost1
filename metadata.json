@@ -1,0 +1,6 @@
+{
+  "name": "Instagram Marketing Marketplace",
+  "description": "A premium, glassmorphic full-stack marketplace for Instagram digital marketing services including followers, likes, comments, and story engagement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
